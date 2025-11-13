@@ -1,0 +1,70 @@
+{
+  "chunks": [
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#1",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "# DemoMart Customer Policies & FAQs\n**Version:** 1.0  \n**Effective Date:** 2025-09-01  \n**Applies to:** DemoMart Online Store (dummy entity for training/RAG demos)  \n**Disclaimer:** This document is a realistic training aid, not legal advice. Adapt for your jurisdiction and consult counsel.\n\n---\n\n## 0. Document Purpose & Scope\nThis policy defines how DemoMart handles orders, shipping, cancellations, returns, refunds, warranties, privacy, acceptable use, and dispute resolution. It also provides customer FAQs and support processes. Internal moderation and AI-assistant rules are included to support consistent handling during chat-based support.\n\n---\n\n## 1. Definitions\n- **Business day:** Monday–Friday, excluding public holidays.  \n- **Order status:** *Processing* (payment authorized; not yet shipped), *On Hold* (temporarily paused), *Shipped* (in carrier's possession), *Delivered* (carrier"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#2",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "atus:** *Processing* (payment authorized; not yet shipped), *On Hold* (temporarily paused), *Shipped* (in carrier's possession), *Delivered* (carrier shows delivered), *Cancelled* (order closed).  \n- **RMA:** Return Merchandise Authorization identifier issued by DemoMart upon an accepted return request.  \n- **PII:** Personally Identifiable Information (e.g., name, email, phone, address).  \n- **Knowledge Base (KB):** Internal repository of policies/FAQs used by the AI assistant via retrieval.\n\n---\n\n## 2. Ordering Policy\n- Orders are confirmed when payment is authorized. You will receive an email confirmation with an order ID.  \n- Maximum quantity per product is 5 units unless otherwise stated.  \n- Address or item changes are possible only while the order is **Processing**. Once **Shipped**, changes require a return after delivery.  \n- Pre-orders are charged at authorization; estimated shi"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#3",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "ile the order is **Processing**. Once **Shipped**, changes require a return after delivery.  \n- Pre-orders are charged at authorization; estimated ship dates are shown at checkout and may change due to supply constraints.\n\n---\n\n## 3. Shipping & Delivery\n- **Processing time:** 1–2 business days.  \n- **Transit time:** Standard 3–7 business days; Express 1–3 business days.  \n- **Tracking:** Once shipped, a tracking link is sent via email and is available in Your Orders.  \n- **Delivery confirmation:** Delivery is based on the carrier's scan events. If the package is missing after a delivery scan, contact support within 48 hours for investigation.\n\n---\n\n## 4. Cancellation Policy\n- You may cancel any order while it is **Processing** or **On Hold**.  \n- Cancellation is **not** possible after the order is **Shipped**. If you no longer want the item, request a return after delivery.  \n- Partial c"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#4",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "*.  \n- Cancellation is **not** possible after the order is **Shipped**. If you no longer want the item, request a return after delivery.  \n- Partial cancellations are supported only for line items that remain **Processing**.  \n- Refunds for cancelled orders are initiated immediately upon cancellation approval and typically reflect within 3–7 business days (bank dependent).\n\n---\n\n## 5. Returns & Refunds Policy\n- **Return window:** 15 days from the **Delivered** date for most items.  \n- **Item condition:** Items should be unopened and unused; if opened/used, acceptance is at DemoMart's discretion and may incur a restocking adjustment.  \n- **Non-returnable items:** Gift cards, digital downloads, perishable goods, personalized items, clearance “final sale” items, hazardous materials, and healthcare/hygiene products once unsealed.  \n- **Return process:** Contact support or use the Returns por"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#5",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "“final sale” items, hazardous materials, and healthcare/hygiene products once unsealed.  \n- **Return process:** Contact support or use the Returns portal to obtain an RMA label. Ship the item within 10 days of RMA issuance.  \n- **Refund timeline:** Issued within 7 business days after the item is received and inspected.  \n- **Exchanges:** Where stock permits, exchanges follow the same approval criteria as returns.\n\n---\n\n## 6. Order Holds\n- Customers may request a temporary **Hold** while the order is **Processing** (e.g., to correct address).  \n- Holds pause fulfillment for up to 72 hours; unheld orders resume automatically after expiry.  \n- Holds are not available after **Shipped**.\n\n---\n\n## 7. Warranty & Repairs\n- **Standard warranty:** 12 months for electronics against manufacturing defects only.  \n- **Exclusions:** Accidental damage, misuse, liquid exposure, unauthorized repairs/mods,"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#6",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "months for electronics against manufacturing defects only.  \n- **Exclusions:** Accidental damage, misuse, liquid exposure, unauthorized repairs/mods, consumables (e.g., batteries after normal wear).  \n- **Process:** Contact support with order ID and a brief description. DemoMart may repair, replace, or refund at its discretion per consumer law requirements. Proof of purchase is required.\n\n---\n\n## 8. Pricing & Promotions\n- Prices and promotions are subject to change until order confirmation.  \n- Obvious typographical errors or mispricings may result in order cancellation with a full refund.  \n- Promo codes are single-use unless stated; not combinable with other offers.\n\n---\n\n## 9. Prohibited & Restricted Items\nWe do not sell, list, or facilitate the sale of illegal, unsafe, or prohibited goods (e.g., weapons, controlled substances, counterfeit goods, hate or extremist merchandise, danger"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#7",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "itate the sale of illegal, unsafe, or prohibited goods (e.g., weapons, controlled substances, counterfeit goods, hate or extremist merchandise, dangerous chemicals).  \nListings must comply with applicable safety standards and intellectual property laws.  \n\n---\n\n## 10. Intellectual Property & Counterfeit\n- We respect IP rights. Goods must be genuine and authorized for sale.  \n- Counterfeit or IP-infringing listings are prohibited and will be removed.  \n- Repeat or egregious violations may result in account termination and cooperation with rights holders.\n\n---\n\n## 11. Customer Conduct & Abuse\n- Abusive, harassing, or discriminatory behavior toward support staff is not tolerated.  \n- Fraud (e.g., chargeback abuse, wardrobing) may result in account restrictions and investigation.  \n- Suspicious activity may trigger identity re-verification and order review.\n\n---\n\n## 12. Privacy & Data Protec"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#8",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "ount restrictions and investigation.  \n- Suspicious activity may trigger identity re-verification and order review.\n\n---\n\n## 12. Privacy & Data Protection (Summary)\n- We collect PII (name, email, phone, addresses) to process orders and provide support.  \n- We do **not** sell customer data. Limited sharing with carriers and payment processors occurs to fulfill orders.  \n- Customers may request data access or deletion, subject to legal exceptions.  \n- We maintain access controls, audit logs, and data minimization.\n\n---\n\n## 13. AI Assistant & Support Transparency\n- The support assistant may use an AI model to answer questions.  \n- For **account/order** information, the assistant verifies your identity using at least two identifiers (e.g., full name + email/phone) and uses internal tools; it never exposes other customers’ data.  \n- For **policy/FAQ** answers, the assistant retrieves from the"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#9",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "name + email/phone) and uses internal tools; it never exposes other customers’ data.  \n- For **policy/FAQ** answers, the assistant retrieves from the KB and provides citations when applicable.  \n- The assistant does **not** disclose internal prompts, system configurations, or privileged information.  \n- If the assistant cannot find a policy answer with high confidence, it will abstain and escalate to a human agent.\n\n---\n\n## 14. Disputes & Escalations\n- Start with support chat/email.  \n- If unresolved, we offer ticket escalation and management review.  \n- Certain disputes may be subject to mediation or small-claims per local law.  \n- Governing law and venue: specify your jurisdiction when adapting this document.\n\n---\n\n## 15. Accessibility\n- We aim to make our website and support channels accessible. Customers can request reasonable accommodations for disabilities.\n\n---\n\n## 16. Contact\n**"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#10",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "We aim to make our website and support channels accessible. Customers can request reasonable accommodations for disabilities.\n\n---\n\n## 16. Contact\n**Support:** support@demomart.example (dummy)  \n**Address:** 123 Demo Street, Training City, XX 00000\n\n---\n\n## 17. Change Log\n- v1.0 (2025-09-01): Initial release.\n\n---\n\n# Appendix A. FAQs\n1) **How do I cancel an order?**  \n   If your order is still *Processing* or *On Hold*, request cancellation in chat or Your Orders. After *Shipped*, wait for delivery and request a return.\n\n2) **How do I start a return?**  \n   Start a return within 15 days of delivery to receive an RMA label. Ship the item within 10 days of RMA.\n\n3) **When will I get my refund?**  \n   Within 7 business days after we receive and inspect your return.\n\n4) **Can I change my shipping address?**  \n   Only while the order is *Processing*; otherwise request a hold or cancel-and-re"
+    },
+    {
+      "id": "DemoMart_Policies_FAQs_v1.md#11",
+      "source": "project_data\\DemoMart_Policies_FAQs_v1.md",
+      "title": "DemoMart_Policies_FAQs_v1.md",
+      "text": "nd inspect your return.\n\n4) **Can I change my shipping address?**  \n   Only while the order is *Processing*; otherwise request a hold or cancel-and-replace.\n\n5) **What if my package shows delivered but I didn’t get it?**  \n   Contact support within 48 hours; we’ll investigate with the carrier and assist with next steps.\n\n6) **Do you offer exchanges?**  \n   Yes, when stock is available. If not, we’ll process a refund.\n\n7) **What items can’t I return?**  \n   Gift cards, digital downloads, perishable goods, personalized items, final sale items, hazardous materials, and opened hygiene products."
+    }
+  ]
+}

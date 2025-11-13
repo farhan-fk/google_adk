@@ -1,0 +1,651 @@
+id,customer_id,product,quantity,price,status,order_date,delivery_date
+20000,1000173,External SSD 1TB,1,117.09,Shipped,8/29/2025,
+20001,1000003,Noise-Cancelling Headphones,2,321.73,Shipped,8/24/2025,
+20002,1000105,4K Monitor,1,587.93,Shipped,8/26/2025,
+20003,1000099,Portable Charger,2,47.9,Shipped,8/23/2025,
+20004,1000151,Fitness Tracker,5,193.74,Shipped,8/22/2025,
+20005,1000095,Portable Charger,1,49.09,Cancelled,8/14/2025,
+20006,1000028,Router AX,1,79.27,Shipped,8/23/2025,
+20007,1000109,Wireless Headphones,1,128.18,Processing,8/30/2025,
+20008,1000026,Smartphone Case,1,13.67,Shipped,8/24/2025,
+20009,1000160,Fitness Tracker,1,199.67,Cancelled,8/10/2025,
+20010,1000168,Gaming Keyboard,1,77.82,Cancelled,8/21/2025,
+20011,1000239,Smartphone Case,2,16.23,Delivered,7/29/2025,8/3/2025
+20012,1000191,Wireless Earbuds,1,88.66,Processing,9/1/2025,
+20013,1000040,Smartwatch,1,116.14,Shipped,8/25/2025,
+20014,1000063,Desk Lamp,1,48.56,Processing,8/31/2025,
+20015,1000182,Noise-Cancelling Headphones,3,346.59,Shipped,8/28/2025,
+20016,1000025,4K Monitor,1,278.28,Shipped,8/29/2025,
+20017,1000228,Gaming Keyboard,1,98.49,Delivered,7/27/2025,7/31/2025
+20018,1000242,Wireless Headphones,3,104.21,Processing,8/31/2025,
+20019,1000320,Webcam 1080p,1,34.05,Processing,9/1/2025,
+20020,1000032,Smartphone Case,1,15.13,Delivered,8/3/2025,8/8/2025
+20021,1000310,Wireless Earbuds,4,79.92,Shipped,8/28/2025,
+20022,1000315,Smartphone Case,1,15.23,Delivered,7/31/2025,8/5/2025
+20023,1000162,Smartwatch,1,159.47,Delivered,8/7/2025,8/13/2025
+20024,1000304,Bluetooth Speaker,3,32.9,Processing,8/30/2025,
+20025,1000243,Mechanical Keyboard,1,241.23,Shipped,8/25/2025,
+20026,1000128,External SSD 1TB,1,175.91,Processing,9/1/2025,
+20027,1000254,Wireless Mouse,2,13.4,Cancelled,8/20/2025,
+20028,1000155,Laptop Sleeve,1,36.24,Shipped,8/29/2025,
+20029,1000163,Mechanical Keyboard,1,128.74,Delivered,7/18/2025,7/21/2025
+20030,1000040,Ergonomic Chair,1,159.18,Delivered,7/8/2025,7/12/2025
+20031,1000126,External SSD 1TB,1,78.41,Processing,8/31/2025,
+20032,1000282,Desk Lamp,1,23.02,On Hold,8/29/2025,
+20033,1000053,Bluetooth Speaker,1,61.78,Processing,8/31/2025,
+20034,1000049,External SSD 1TB,1,134.79,Delivered,7/14/2025,7/17/2025
+20035,1000228,Wireless Mouse,2,24.0,Shipped,8/24/2025,
+20036,1000317,Portable Charger,2,64.87,Delivered,8/3/2025,8/7/2025
+20037,1000340,Fitness Tracker,1,171.36,Shipped,8/25/2025,
+20038,1000143,Power Strip,1,13.88,Shipped,8/27/2025,
+20039,1000133,Gaming Keyboard,1,115.9,Processing,8/31/2025,
+20040,1000120,Laptop Sleeve,1,24.84,Cancelled,8/12/2025,
+20041,1000096,Wireless Earbuds,1,47.12,Shipped,8/22/2025,
+20042,1000125,Ergonomic Chair,1,257.88,Delivered,8/12/2025,8/15/2025
+20043,1000051,Mechanical Keyboard,1,248.27,Processing,9/1/2025,
+20044,1000243,Portable Charger,1,70.42,Cancelled,8/28/2025,
+20045,1000020,Noise-Cancelling Headphones,2,169.86,Processing,8/31/2025,
+20046,1000307,Power Strip,1,12.26,Processing,9/1/2025,
+20047,1000262,Wireless Mouse,3,34.1,Shipped,8/23/2025,
+20048,1000340,Wireless Headphones,1,67.39,Shipped,8/24/2025,
+20049,1000317,USB-C Cable,2,9.04,Shipped,8/24/2025,
+20050,1000072,Smartphone Case,1,14.07,Shipped,8/23/2025,
+20051,1000306,Gaming Keyboard,1,172.2,Delivered,7/24/2025,7/30/2025
+20052,1000209,USB-C Cable,1,8.58,Shipped,8/22/2025,
+20053,1000104,Smartphone Case,1,25.9,Shipped,8/22/2025,
+20054,1000032,External SSD 1TB,1,83.17,Shipped,8/22/2025,
+20055,1000281,Laptop Sleeve,1,37.36,Processing,8/30/2025,
+20056,1000083,Webcam 1080p,1,99.53,Shipped,8/29/2025,
+20057,1000145,Noise-Cancelling Headphones,2,225.34,Processing,9/1/2025,
+20058,1000290,USB-C Cable,1,11.79,Processing,8/30/2025,
+20059,1000186,Gaming Keyboard,2,108.6,Shipped,8/26/2025,
+20060,1000003,External SSD 1TB,4,187.2,Shipped,8/25/2025,
+20061,1000046,Webcam 1080p,1,87.77,Shipped,8/26/2025,
+20062,1000083,Laptop Sleeve,1,15.51,Shipped,8/23/2025,
+20063,1000328,Webcam 1080p,1,38.89,Delivered,8/13/2025,8/16/2025
+20064,1000189,Ergonomic Chair,1,151.5,Shipped,8/27/2025,
+20065,1000082,Ergonomic Chair,1,151.53,Processing,8/30/2025,
+20066,1000196,4K Monitor,4,501.41,Delivered,7/9/2025,7/15/2025
+20067,1000101,Noise-Cancelling Headphones,4,137.99,Cancelled,8/10/2025,
+20068,1000247,Wireless Earbuds,2,45.86,Cancelled,8/28/2025,
+20069,1000198,Bluetooth Speaker,1,138.5,Delivered,8/3/2025,8/6/2025
+20070,1000082,Portable Charger,2,57.25,Delivered,7/29/2025,8/2/2025
+20071,1000100,4K Monitor,1,273.18,Processing,9/1/2025,
+20072,1000204,Ergonomic Chair,1,146.93,Shipped,8/29/2025,
+20073,1000076,Portable Charger,1,78.23,Delivered,8/2/2025,8/8/2025
+20074,1000098,Smartphone Case,2,27.67,Delivered,7/31/2025,8/3/2025
+20075,1000344,Smartphone Case,1,23.35,Shipped,8/22/2025,
+20076,1000199,Router AX,1,141.14,Delivered,7/23/2025,7/26/2025
+20077,1000156,External SSD 1TB,1,110.06,Processing,8/30/2025,
+20078,1000199,USB-C Cable,1,12.25,Shipped,8/27/2025,
+20079,1000011,Wireless Headphones,1,103.31,Shipped,8/28/2025,
+20080,1000120,Mechanical Keyboard,1,205.07,Delivered,8/18/2025,8/23/2025
+20081,1000234,Wireless Mouse,1,51.08,Shipped,8/25/2025,
+20082,1000034,Laptop Sleeve,1,27.54,Shipped,8/24/2025,
+20083,1000226,Ergonomic Chair,2,253.04,Processing,8/31/2025,
+20084,1000325,Laptop Sleeve,2,17.87,Delivered,7/26/2025,8/1/2025
+20085,1000261,Bluetooth Speaker,1,36.5,Shipped,8/22/2025,
+20086,1000193,Laptop Sleeve,1,15.89,Processing,8/30/2025,
+20087,1000314,Fitness Tracker,2,95.17,On Hold,8/30/2025,
+20088,1000251,Noise-Cancelling Headphones,3,386.98,Cancelled,8/9/2025,
+20089,1000084,Portable Charger,1,23.92,Shipped,8/23/2025,
+20090,1000129,Wireless Mouse,2,28.21,Delivered,8/9/2025,8/12/2025
+20091,1000233,Laptop Sleeve,4,23.89,On Hold,8/29/2025,
+20092,1000245,Gaming Keyboard,1,138.77,Delivered,8/11/2025,8/14/2025
+20093,1000121,Wireless Earbuds,3,80.94,Processing,9/1/2025,
+20094,1000206,Wireless Mouse,1,42.91,Shipped,8/23/2025,
+20095,1000167,Webcam 1080p,1,46.86,Delivered,7/6/2025,7/9/2025
+20096,1000058,Ergonomic Chair,2,114.56,Delivered,8/15/2025,8/19/2025
+20097,1000231,Desk Lamp,2,30.85,Delivered,8/3/2025,8/7/2025
+20098,1000053,Smartwatch,1,298.58,Delivered,8/16/2025,8/19/2025
+20099,1000201,USB-C Cable,1,9.7,On Hold,8/29/2025,
+20100,1000295,Laptop Sleeve,1,27.6,Delivered,7/19/2025,7/25/2025
+20101,1000226,Portable Charger,1,30.6,Delivered,7/3/2025,7/7/2025
+20102,1000024,Noise-Cancelling Headphones,2,345.94,Shipped,8/26/2025,
+20103,1000327,Power Strip,1,28.42,Delivered,7/24/2025,7/30/2025
+20104,1000000,Smartphone Case,1,14.42,Shipped,8/26/2025,
+20105,1000320,External SSD 1TB,2,124.29,Shipped,8/27/2025,
+20106,1000024,Laptop Sleeve,2,32.08,Delivered,8/18/2025,8/23/2025
+20107,1000023,Wireless Headphones,2,63.8,Shipped,8/27/2025,
+20108,1000155,Fitness Tracker,1,137.99,Shipped,8/23/2025,
+20109,1000211,Power Strip,1,14.62,Processing,8/31/2025,
+20110,1000187,Router AX,1,215.68,Processing,8/30/2025,
+20111,1000007,Portable Charger,1,62.44,Shipped,8/26/2025,
+20112,1000032,Laptop Sleeve,1,45.48,Delivered,7/28/2025,8/1/2025
+20113,1000205,Smartwatch,1,293.42,Processing,8/31/2025,
+20114,1000287,USB-C Cable,2,14.32,Shipped,8/26/2025,
+20115,1000308,Ergonomic Chair,4,320.05,Processing,9/1/2025,
+20116,1000000,Smartphone Case,1,11.22,Processing,9/1/2025,
+20117,1000095,Portable Charger,1,29.54,Cancelled,8/26/2025,
+20118,1000053,Wireless Headphones,1,102.87,Delivered,8/19/2025,8/23/2025
+20119,1000100,Laptop Sleeve,1,29.45,Shipped,8/29/2025,
+20120,1000329,Ergonomic Chair,1,294.27,Shipped,8/27/2025,
+20121,1000313,Wireless Mouse,1,36.89,Processing,9/1/2025,
+20122,1000320,Smartphone Case,1,29.87,Delivered,8/14/2025,8/17/2025
+20123,1000244,Desk Lamp,2,10.24,Delivered,7/28/2025,8/3/2025
+20124,1000238,Bluetooth Speaker,3,119.0,Shipped,8/29/2025,
+20125,1000115,Fitness Tracker,1,103.98,Delivered,8/10/2025,8/16/2025
+20126,1000063,Wireless Earbuds,1,138.03,Cancelled,8/4/2025,
+20127,1000134,Smartphone Case,2,15.31,Shipped,8/24/2025,
+20128,1000223,Ergonomic Chair,5,391.56,Shipped,8/26/2025,
+20129,1000111,Bluetooth Speaker,1,135.6,Processing,9/1/2025,
+20130,1000133,Portable Charger,1,70.49,Processing,8/30/2025,
+20131,1000081,Wireless Earbuds,3,61.1,Shipped,8/24/2025,
+20132,1000307,Portable Charger,3,42.76,Delivered,7/28/2025,8/3/2025
+20133,1000340,Desk Lamp,1,28.77,Delivered,8/17/2025,8/22/2025
+20134,1000003,Wireless Headphones,1,90.59,Delivered,8/13/2025,8/18/2025
+20135,1000292,Noise-Cancelling Headphones,2,336.75,Shipped,8/22/2025,
+20136,1000299,Bluetooth Speaker,2,97.81,Processing,9/1/2025,
+20137,1000016,Wireless Headphones,1,67.82,Delivered,8/21/2025,8/24/2025
+20138,1000082,USB-C Cable,1,19.67,Delivered,7/24/2025,7/30/2025
+20139,1000015,Smartphone Case,2,12.76,Delivered,8/16/2025,8/22/2025
+20140,1000021,Bluetooth Speaker,1,118.4,Processing,9/1/2025,
+20141,1000302,USB-C Cable,1,8.78,On Hold,8/29/2025,
+20142,1000273,Bluetooth Speaker,1,135.56,Delivered,8/21/2025,8/25/2025
+20143,1000196,Fitness Tracker,1,102.05,Processing,9/1/2025,
+20144,1000017,Smartphone Case,2,28.98,Cancelled,8/28/2025,
+20145,1000324,Bluetooth Speaker,1,129.0,Delivered,8/20/2025,8/25/2025
+20146,1000147,4K Monitor,1,239.94,Processing,8/30/2025,
+20147,1000330,Gaming Keyboard,1,94.16,Shipped,8/28/2025,
+20148,1000133,Wireless Headphones,1,84.55,Cancelled,8/28/2025,
+20149,1000024,USB-C Cable,1,18.73,Delivered,8/4/2025,8/10/2025
+20150,1000308,Ergonomic Chair,1,242.81,Shipped,8/29/2025,
+20151,1000015,External SSD 1TB,1,74.05,Shipped,8/25/2025,
+20152,1000050,USB-C Cable,2,12.56,Processing,9/1/2025,
+20153,1000289,Gaming Keyboard,1,157.15,Delivered,7/22/2025,7/27/2025
+20154,1000294,Noise-Cancelling Headphones,1,151.1,Processing,8/31/2025,
+20155,1000103,Noise-Cancelling Headphones,1,328.64,On Hold,8/29/2025,
+20156,1000002,USB-C Cable,1,12.86,Shipped,8/22/2025,
+20157,1000094,4K Monitor,4,437.01,On Hold,8/28/2025,
+20158,1000263,Smartwatch,6,215.59,Processing,9/1/2025,
+20159,1000109,Portable Charger,1,49.89,Processing,8/31/2025,
+20160,1000325,Bluetooth Speaker,1,88.83,On Hold,8/30/2025,
+20161,1000287,Fitness Tracker,2,151.62,Shipped,8/28/2025,
+20162,1000205,Webcam 1080p,3,119.17,Delivered,7/20/2025,7/25/2025
+20163,1000216,Wireless Headphones,1,86.03,Shipped,8/27/2025,
+20164,1000219,Desk Lamp,2,30.04,Shipped,8/23/2025,
+20165,1000322,Portable Charger,3,76.63,Processing,9/1/2025,
+20166,1000304,Router AX,1,179.25,Shipped,8/25/2025,
+20167,1000167,Ergonomic Chair,3,146.59,Delivered,7/16/2025,7/19/2025
+20168,1000338,Desk Lamp,1,39.67,Processing,8/31/2025,
+20169,1000224,Smartwatch,1,215.82,Processing,8/31/2025,
+20170,1000236,Portable Charger,1,50.45,Shipped,8/27/2025,
+20171,1000316,Laptop Sleeve,1,40.31,On Hold,8/27/2025,
+20172,1000167,Router AX,3,154.43,Processing,8/31/2025,
+20173,1000167,Gaming Keyboard,1,88.79,On Hold,8/30/2025,
+20174,1000052,Wireless Mouse,1,58.22,Processing,9/1/2025,
+20175,1000196,Laptop Sleeve,1,49.42,Delivered,8/3/2025,8/7/2025
+20176,1000152,External SSD 1TB,1,105.59,Processing,8/30/2025,
+20177,1000054,Smartwatch,1,141.28,Shipped,8/28/2025,
+20178,1000017,Wireless Headphones,1,87.92,Delivered,8/17/2025,8/20/2025
+20179,1000113,Ergonomic Chair,1,394.25,Shipped,8/24/2025,
+20180,1000011,Laptop Sleeve,1,23.99,Delivered,7/7/2025,7/12/2025
+20181,1000002,Portable Charger,1,74.47,Shipped,8/22/2025,
+20182,1000293,Power Strip,2,24.47,Shipped,8/24/2025,
+20183,1000117,Power Strip,1,26.74,Delivered,7/28/2025,8/2/2025
+20184,1000328,Fitness Tracker,1,129.0,Shipped,8/29/2025,
+20185,1000321,Fitness Tracker,1,186.31,Processing,8/31/2025,
+20186,1000204,Wireless Mouse,1,24.74,Shipped,8/29/2025,
+20187,1000233,Wireless Headphones,1,103.5,Shipped,8/22/2025,
+20188,1000345,Wireless Mouse,3,55.03,Shipped,8/23/2025,
+20189,1000005,Webcam 1080p,2,113.18,Cancelled,8/18/2025,
+20190,1000054,Smartphone Case,1,15.01,Processing,8/31/2025,
+20191,1000102,Ergonomic Chair,1,204.45,Delivered,8/12/2025,8/17/2025
+20192,1000233,Desk Lamp,1,18.19,Shipped,8/23/2025,
+20193,1000008,USB-C Cable,1,13.29,Shipped,8/23/2025,
+20194,1000233,Gaming Keyboard,1,198.53,Processing,8/31/2025,
+20195,1000263,Fitness Tracker,1,164.77,Delivered,7/15/2025,7/19/2025
+20196,1000326,Smartphone Case,3,15.04,Shipped,8/23/2025,
+20197,1000031,Wireless Headphones,1,65.25,Cancelled,8/6/2025,
+20198,1000321,USB-C Cable,1,14.11,Processing,9/1/2025,
+20199,1000155,Webcam 1080p,1,123.98,Shipped,8/22/2025,
+20200,1000112,Webcam 1080p,2,76.2,Processing,9/1/2025,
+20201,1000035,Gaming Keyboard,1,120.36,Shipped,8/27/2025,
+20202,1000115,Laptop Sleeve,2,27.35,Delivered,7/28/2025,8/3/2025
+20203,1000211,Mechanical Keyboard,4,249.26,Delivered,8/20/2025,8/23/2025
+20204,1000332,Laptop Sleeve,1,42.28,Shipped,8/26/2025,
+20205,1000117,Smartwatch,1,240.83,Delivered,8/13/2025,8/17/2025
+20206,1000218,Wireless Mouse,1,35.62,Delivered,7/20/2025,7/25/2025
+20207,1000143,USB-C Cable,2,9.42,Shipped,8/22/2025,
+20208,1000245,4K Monitor,1,371.39,Delivered,7/11/2025,7/15/2025
+20209,1000337,USB-C Cable,1,8.13,Shipped,8/25/2025,
+20210,1000197,Smartphone Case,5,11.7,Shipped,8/28/2025,
+20211,1000166,Laptop Sleeve,4,33.56,Shipped,8/24/2025,
+20212,1000298,Wireless Headphones,1,106.0,Processing,9/1/2025,
+20213,1000036,Noise-Cancelling Headphones,1,175.0,Processing,9/1/2025,
+20214,1000073,Portable Charger,1,31.13,Shipped,8/23/2025,
+20215,1000078,Gaming Keyboard,6,185.6,Delivered,7/24/2025,7/27/2025
+20216,1000085,Router AX,2,228.22,Delivered,7/9/2025,7/15/2025
+20217,1000046,Desk Lamp,1,41.51,Delivered,7/19/2025,7/24/2025
+20218,1000101,4K Monitor,2,477.11,Shipped,8/24/2025,
+20219,1000224,Fitness Tracker,1,142.15,Shipped,8/24/2025,
+20220,1000119,Laptop Sleeve,1,31.55,Shipped,8/25/2025,
+20221,1000247,Mechanical Keyboard,1,232.03,Delivered,7/6/2025,7/10/2025
+20222,1000126,4K Monitor,1,265.84,Shipped,8/25/2025,
+20223,1000003,Wireless Mouse,1,52.51,Shipped,8/26/2025,
+20224,1000288,4K Monitor,3,466.11,Delivered,7/18/2025,7/22/2025
+20225,1000191,External SSD 1TB,1,124.44,On Hold,8/28/2025,
+20226,1000038,Wireless Mouse,1,42.93,Delivered,8/14/2025,8/18/2025
+20227,1000014,Wireless Headphones,1,102.67,Delivered,7/16/2025,7/20/2025
+20228,1000169,Fitness Tracker,2,136.37,Shipped,8/22/2025,
+20229,1000073,Smartphone Case,2,14.26,Shipped,8/26/2025,
+20230,1000064,Wireless Earbuds,1,50.38,Delivered,7/9/2025,7/13/2025
+20231,1000174,4K Monitor,1,511.4,Shipped,8/23/2025,
+20232,1000107,Noise-Cancelling Headphones,2,230.55,Shipped,8/29/2025,
+20233,1000283,Smartphone Case,1,26.52,Shipped,8/24/2025,
+20234,1000252,Webcam 1080p,2,63.36,On Hold,8/27/2025,
+20235,1000259,USB-C Cable,1,19.64,Delivered,8/2/2025,8/6/2025
+20236,1000060,Wireless Earbuds,1,61.14,Delivered,8/10/2025,8/13/2025
+20237,1000065,Power Strip,1,29.39,Processing,8/31/2025,
+20238,1000020,Webcam 1080p,1,102.26,Delivered,8/2/2025,8/5/2025
+20239,1000279,Power Strip,1,9.08,Shipped,8/25/2025,
+20240,1000003,Smartphone Case,2,13.79,Cancelled,8/8/2025,
+20241,1000311,Smartphone Case,1,25.77,Cancelled,8/6/2025,
+20242,1000313,Webcam 1080p,3,91.66,Delivered,7/24/2025,7/28/2025
+20243,1000305,Bluetooth Speaker,2,55.49,Delivered,8/2/2025,8/5/2025
+20244,1000234,Wireless Mouse,1,17.75,Processing,8/30/2025,
+20245,1000018,External SSD 1TB,1,170.68,Cancelled,8/21/2025,
+20246,1000335,Wireless Headphones,1,85.81,Delivered,8/5/2025,8/8/2025
+20247,1000158,Desk Lamp,2,38.4,Delivered,8/14/2025,8/17/2025
+20248,1000094,External SSD 1TB,1,74.44,Processing,8/31/2025,
+20249,1000289,Power Strip,1,28.53,Processing,9/1/2025,
+20250,1000290,Ergonomic Chair,3,111.8,Processing,8/31/2025,
+20251,1000215,Power Strip,1,23.3,Shipped,8/28/2025,
+20252,1000034,Wireless Headphones,1,107.59,Shipped,8/28/2025,
+20253,1000337,Laptop Sleeve,1,31.63,Shipped,8/28/2025,
+20254,1000052,Bluetooth Speaker,1,107.33,Processing,8/30/2025,
+20255,1000077,Wireless Headphones,2,89.88,Processing,8/30/2025,
+20256,1000342,Fitness Tracker,1,198.25,Delivered,7/18/2025,7/23/2025
+20257,1000111,Fitness Tracker,3,86.76,Processing,8/30/2025,
+20258,1000291,Portable Charger,1,47.04,Delivered,7/30/2025,8/3/2025
+20259,1000025,USB-C Cable,1,16.83,Delivered,7/6/2025,7/11/2025
+20260,1000074,Bluetooth Speaker,5,65.17,Shipped,8/23/2025,
+20261,1000255,Mechanical Keyboard,1,187.2,Delivered,8/8/2025,8/12/2025
+20262,1000026,Smartphone Case,1,10.22,Processing,9/1/2025,
+20263,1000333,Router AX,2,65.93,Shipped,8/25/2025,
+20264,1000307,Wireless Mouse,1,58.0,Delivered,7/22/2025,7/26/2025
+20265,1000311,Smartphone Case,1,16.32,Cancelled,8/28/2025,
+20266,1000224,4K Monitor,3,470.74,Processing,9/1/2025,
+20267,1000059,USB-C Cable,1,19.34,Processing,8/30/2025,
+20268,1000213,4K Monitor,3,354.28,Delivered,7/24/2025,7/29/2025
+20269,1000139,Power Strip,1,15.34,Shipped,8/23/2025,
+20270,1000318,Router AX,1,116.4,Delivered,7/29/2025,8/2/2025
+20271,1000007,Laptop Sleeve,1,36.03,Shipped,8/26/2025,
+20272,1000219,Portable Charger,1,42.59,Delivered,8/11/2025,8/16/2025
+20273,1000308,Portable Charger,4,68.44,Shipped,8/25/2025,
+20274,1000000,Wireless Earbuds,1,68.92,Shipped,8/24/2025,
+20275,1000300,Smartphone Case,1,15.76,Processing,8/31/2025,
+20276,1000292,Laptop Sleeve,1,24.57,Delivered,8/18/2025,8/22/2025
+20277,1000280,4K Monitor,3,338.73,Processing,9/1/2025,
+20278,1000283,4K Monitor,1,518.95,Processing,8/30/2025,
+20279,1000119,Noise-Cancelling Headphones,2,282.06,Delivered,7/30/2025,8/3/2025
+20280,1000238,Gaming Keyboard,1,188.89,Shipped,8/24/2025,
+20281,1000004,Webcam 1080p,4,75.96,Processing,9/1/2025,
+20282,1000181,Bluetooth Speaker,1,57.93,Shipped,8/28/2025,
+20283,1000132,Ergonomic Chair,1,196.29,Shipped,8/28/2025,
+20284,1000103,Gaming Keyboard,3,81.89,Processing,8/31/2025,
+20285,1000148,USB-C Cable,1,14.08,Shipped,8/28/2025,
+20286,1000264,Laptop Sleeve,2,23.61,Cancelled,8/16/2025,
+20287,1000252,USB-C Cable,1,18.12,Shipped,8/29/2025,
+20288,1000237,Bluetooth Speaker,1,48.73,Shipped,8/22/2025,
+20289,1000176,Smartwatch,1,203.88,Processing,9/1/2025,
+20290,1000017,Gaming Keyboard,1,198.55,Delivered,8/13/2025,8/17/2025
+20291,1000248,Power Strip,1,20.47,Shipped,8/23/2025,
+20292,1000143,External SSD 1TB,1,82.61,Shipped,8/27/2025,
+20293,1000303,Router AX,1,242.68,Shipped,8/24/2025,
+20294,1000019,Wireless Earbuds,4,62.1,Processing,8/31/2025,
+20295,1000042,Wireless Headphones,1,63.56,Shipped,8/23/2025,
+20296,1000234,4K Monitor,1,578.87,Cancelled,8/4/2025,
+20297,1000032,Router AX,1,177.96,Cancelled,8/14/2025,
+20298,1000046,Smartwatch,1,163.73,Processing,9/1/2025,
+20299,1000045,Ergonomic Chair,2,217.93,Shipped,8/27/2025,
+20300,1000081,USB-C Cable,4,19.51,On Hold,8/29/2025,
+20301,1000113,Wireless Mouse,1,14.81,Shipped,8/25/2025,
+20302,1000180,Smartphone Case,1,28.05,Cancelled,8/29/2025,
+20303,1000024,Smartwatch,9,257.26,Delivered,7/30/2025,8/3/2025
+20304,1000331,4K Monitor,1,222.3,Processing,9/1/2025,
+20305,1000002,Gaming Keyboard,1,151.52,Shipped,8/23/2025,
+20306,1000302,Mechanical Keyboard,1,203.99,Processing,8/31/2025,
+20307,1000165,USB-C Cable,3,9.59,Processing,9/1/2025,
+20308,1000246,Webcam 1080p,2,46.85,Processing,8/31/2025,
+20309,1000073,Wireless Headphones,1,92.74,Cancelled,8/5/2025,
+20310,1000018,Wireless Mouse,1,56.59,Processing,8/30/2025,
+20311,1000316,USB-C Cable,2,18.43,Processing,8/30/2025,
+20312,1000228,Fitness Tracker,3,190.36,Shipped,8/22/2025,
+20313,1000011,Bluetooth Speaker,3,84.27,Shipped,8/29/2025,
+20314,1000119,4K Monitor,2,246.23,Shipped,8/28/2025,
+20315,1000169,Portable Charger,1,64.15,Processing,8/31/2025,
+20316,1000231,Desk Lamp,1,45.56,Shipped,8/28/2025,
+20317,1000076,Smartwatch,1,183.64,Processing,8/31/2025,
+20318,1000013,Smartwatch,1,214.19,Shipped,8/22/2025,
+20319,1000085,Smartwatch,2,198.19,Shipped,8/25/2025,
+20320,1000247,Fitness Tracker,1,89.93,Shipped,8/28/2025,
+20321,1000323,Gaming Keyboard,1,133.98,Delivered,7/4/2025,7/10/2025
+20322,1000061,Smartwatch,1,250.96,On Hold,8/29/2025,
+20323,1000221,Smartwatch,2,299.61,Cancelled,8/24/2025,
+20324,1000049,Webcam 1080p,1,58.93,Delivered,8/8/2025,8/11/2025
+20325,1000029,Noise-Cancelling Headphones,1,143.3,Delivered,8/10/2025,8/16/2025
+20326,1000226,Ergonomic Chair,1,202.26,Processing,8/31/2025,
+20327,1000000,Ergonomic Chair,1,185.91,Shipped,8/27/2025,
+20328,1000020,External SSD 1TB,4,98.36,Shipped,8/29/2025,
+20329,1000070,Wireless Mouse,1,37.51,Processing,9/1/2025,
+20330,1000089,Gaming Keyboard,3,140.09,Delivered,7/30/2025,8/4/2025
+20331,1000311,4K Monitor,1,504.5,Processing,9/1/2025,
+20332,1000070,Router AX,1,183.97,Delivered,7/28/2025,7/31/2025
+20333,1000098,Power Strip,2,14.77,Processing,8/30/2025,
+20334,1000266,External SSD 1TB,1,179.33,Cancelled,8/15/2025,
+20335,1000265,USB-C Cable,2,10.68,Delivered,8/21/2025,8/24/2025
+20336,1000252,Bluetooth Speaker,1,31.84,Cancelled,8/15/2025,
+20337,1000244,Laptop Sleeve,1,45.51,Shipped,8/24/2025,
+20338,1000095,Power Strip,1,26.29,Shipped,8/27/2025,
+20339,1000083,USB-C Cable,1,14.04,Delivered,7/20/2025,7/25/2025
+20340,1000182,Ergonomic Chair,4,379.63,On Hold,8/27/2025,
+20341,1000036,Fitness Tracker,1,116.36,Processing,8/30/2025,
+20342,1000164,Webcam 1080p,1,87.62,Delivered,7/7/2025,7/12/2025
+20343,1000149,Fitness Tracker,2,194.02,Shipped,8/23/2025,
+20344,1000262,Wireless Headphones,1,97.13,Shipped,8/22/2025,
+20345,1000010,Portable Charger,2,78.04,Processing,8/30/2025,
+20346,1000093,Wireless Mouse,3,17.82,Shipped,8/22/2025,
+20347,1000015,Wireless Headphones,1,66.74,Delivered,8/17/2025,8/21/2025
+20348,1000099,Smartwatch,1,103.53,Shipped,8/26/2025,
+20349,1000295,Mechanical Keyboard,1,159.34,Delivered,8/7/2025,8/10/2025
+20350,1000052,USB-C Cable,2,18.16,Delivered,7/24/2025,7/27/2025
+20351,1000023,Smartwatch,1,124.6,Shipped,8/26/2025,
+20352,1000256,Smartwatch,1,122.0,Processing,8/30/2025,
+20353,1000070,Desk Lamp,2,33.66,Delivered,7/14/2025,7/19/2025
+20354,1000075,Power Strip,2,18.16,Shipped,8/22/2025,
+20355,1000009,Webcam 1080p,1,99.38,Shipped,8/26/2025,
+20356,1000308,Ergonomic Chair,2,110.85,On Hold,8/27/2025,
+20357,1000026,USB-C Cable,1,10.73,Processing,8/31/2025,
+20358,1000171,External SSD 1TB,2,179.58,Shipped,8/25/2025,
+20359,1000164,Webcam 1080p,1,114.75,Processing,8/31/2025,
+20360,1000264,Laptop Sleeve,1,48.52,Cancelled,8/12/2025,
+20361,1000127,External SSD 1TB,2,156.2,Processing,8/31/2025,
+20362,1000055,Ergonomic Chair,2,156.24,Shipped,8/29/2025,
+20363,1000102,Ergonomic Chair,2,300.73,Processing,8/30/2025,
+20364,1000215,Webcam 1080p,4,107.65,Cancelled,8/6/2025,
+20365,1000324,Smartphone Case,1,26.18,Delivered,7/21/2025,7/24/2025
+20366,1000020,Smartphone Case,1,27.3,Delivered,7/8/2025,7/14/2025
+20367,1000347,Router AX,1,104.68,Shipped,8/23/2025,
+20368,1000018,Router AX,1,70.09,Processing,8/31/2025,
+20369,1000006,External SSD 1TB,1,100.75,Processing,8/30/2025,
+20370,1000057,Noise-Cancelling Headphones,1,204.26,Processing,8/31/2025,
+20371,1000030,Router AX,1,241.81,Cancelled,8/13/2025,
+20372,1000137,Bluetooth Speaker,1,85.96,Shipped,8/26/2025,
+20373,1000075,Mechanical Keyboard,1,83.53,Processing,8/31/2025,
+20374,1000150,External SSD 1TB,1,145.04,Shipped,8/24/2025,
+20375,1000044,Desk Lamp,1,21.48,Shipped,8/27/2025,
+20376,1000291,Portable Charger,1,59.01,Processing,8/30/2025,
+20377,1000187,Mechanical Keyboard,3,229.43,Shipped,8/24/2025,
+20378,1000244,4K Monitor,1,527.52,Processing,8/30/2025,
+20379,1000170,Portable Charger,1,31.32,Shipped,8/25/2025,
+20380,1000299,Webcam 1080p,1,31.18,Shipped,8/29/2025,
+20381,1000122,Wireless Earbuds,1,101.22,Shipped,8/25/2025,
+20382,1000145,Gaming Keyboard,1,94.32,Delivered,7/12/2025,7/17/2025
+20383,1000081,Desk Lamp,5,12.66,Delivered,7/25/2025,7/29/2025
+20384,1000225,Smartphone Case,1,20.33,Delivered,7/15/2025,7/19/2025
+20385,1000181,Fitness Tracker,2,137.71,On Hold,8/28/2025,
+20386,1000346,Laptop Sleeve,2,29.58,Delivered,8/10/2025,8/15/2025
+20387,1000071,Gaming Keyboard,1,142.43,Delivered,7/21/2025,7/24/2025
+20388,1000265,Fitness Tracker,6,166.03,Delivered,7/13/2025,7/19/2025
+20389,1000243,Smartwatch,1,256.98,Delivered,8/21/2025,8/25/2025
+20390,1000065,External SSD 1TB,1,183.2,Processing,9/1/2025,
+20391,1000281,Power Strip,2,10.57,Shipped,8/22/2025,
+20392,1000292,Laptop Sleeve,1,29.62,Delivered,7/12/2025,7/15/2025
+20393,1000318,Router AX,2,72.2,Delivered,8/10/2025,8/16/2025
+20394,1000234,Noise-Cancelling Headphones,1,316.91,Shipped,8/22/2025,
+20395,1000200,Ergonomic Chair,3,266.6,Shipped,8/28/2025,
+20396,1000164,Wireless Headphones,1,115.09,Delivered,7/8/2025,7/11/2025
+20397,1000255,Webcam 1080p,1,74.39,Processing,8/31/2025,
+20398,1000155,Laptop Sleeve,1,30.24,Shipped,8/27/2025,
+20399,1000118,Bluetooth Speaker,3,128.59,Shipped,8/29/2025,
+20400,1000311,Portable Charger,2,77.52,Processing,8/30/2025,
+20401,1000218,Wireless Headphones,1,61.78,Shipped,8/23/2025,
+20402,1000254,Noise-Cancelling Headphones,1,376.08,Delivered,7/17/2025,7/23/2025
+20403,1000275,Router AX,1,249.66,Shipped,8/26/2025,
+20404,1000264,External SSD 1TB,5,120.63,Shipped,8/25/2025,
+20405,1000304,USB-C Cable,1,12.33,Processing,8/31/2025,
+20406,1000034,Ergonomic Chair,3,168.77,Shipped,8/25/2025,
+20407,1000256,Webcam 1080p,3,94.84,Cancelled,8/13/2025,
+20408,1000078,Gaming Keyboard,1,194.66,Shipped,8/22/2025,
+20409,1000225,Router AX,1,229.82,Shipped,8/28/2025,
+20410,1000271,Bluetooth Speaker,1,50.48,Shipped,8/28/2025,
+20411,1000038,Noise-Cancelling Headphones,2,253.77,Processing,8/31/2025,
+20412,1000150,Wireless Earbuds,4,130.25,On Hold,8/28/2025,
+20413,1000215,Wireless Mouse,6,37.62,Delivered,7/30/2025,8/5/2025
+20414,1000106,Ergonomic Chair,1,367.93,Shipped,8/24/2025,
+20415,1000030,Power Strip,1,21.26,Shipped,8/29/2025,
+20416,1000323,Smartphone Case,1,23.82,Processing,9/1/2025,
+20417,1000001,Noise-Cancelling Headphones,1,313.18,Shipped,8/29/2025,
+20418,1000155,Webcam 1080p,1,114.21,Shipped,8/28/2025,
+20419,1000342,Wireless Headphones,1,73.76,Shipped,8/28/2025,
+20420,1000283,Power Strip,1,13.84,Delivered,8/14/2025,8/19/2025
+20421,1000272,Ergonomic Chair,3,399.12,Shipped,8/22/2025,
+20422,1000210,Router AX,3,74.29,Processing,8/30/2025,
+20423,1000260,Fitness Tracker,4,73.76,Processing,9/1/2025,
+20424,1000267,4K Monitor,3,529.25,Delivered,7/15/2025,7/21/2025
+20425,1000031,Wireless Headphones,4,107.91,Shipped,8/29/2025,
+20426,1000073,Portable Charger,1,41.22,Processing,8/31/2025,
+20427,1000136,Fitness Tracker,3,181.7,Cancelled,8/26/2025,
+20428,1000032,USB-C Cable,1,8.67,Delivered,8/2/2025,8/5/2025
+20429,1000010,Smartphone Case,1,14.39,Shipped,8/23/2025,
+20430,1000022,Mechanical Keyboard,1,70.36,Processing,8/31/2025,
+20431,1000114,Smartphone Case,4,13.18,Shipped,8/25/2025,
+20432,1000088,Wireless Earbuds,1,40.67,Delivered,8/14/2025,8/20/2025
+20433,1000233,Noise-Cancelling Headphones,1,225.5,Shipped,8/24/2025,
+20434,1000253,Bluetooth Speaker,1,59.14,Shipped,8/23/2025,
+20435,1000299,Portable Charger,3,44.8,Shipped,8/26/2025,
+20436,1000248,Wireless Headphones,2,115.48,Processing,8/30/2025,
+20437,1000088,Wireless Mouse,1,29.83,Processing,8/30/2025,
+20438,1000148,Webcam 1080p,1,86.14,Processing,8/30/2025,
+20439,1000273,Webcam 1080p,1,63.58,Delivered,7/25/2025,7/31/2025
+20440,1000063,External SSD 1TB,1,177.35,Shipped,8/24/2025,
+20441,1000125,Webcam 1080p,1,49.11,Shipped,8/29/2025,
+20442,1000121,External SSD 1TB,1,74.53,Delivered,7/22/2025,7/25/2025
+20443,1000174,Laptop Sleeve,1,23.45,Processing,8/31/2025,
+20444,1000100,Smartwatch,4,208.96,Delivered,7/23/2025,7/28/2025
+20445,1000284,Mechanical Keyboard,2,148.73,Delivered,7/16/2025,7/20/2025
+20446,1000122,Wireless Mouse,1,30.28,Processing,8/31/2025,
+20447,1000207,Webcam 1080p,1,92.92,Shipped,8/23/2025,
+20448,1000152,4K Monitor,1,401.92,Processing,8/30/2025,
+20449,1000231,Laptop Sleeve,1,47.96,On Hold,8/28/2025,
+20450,1000305,Mechanical Keyboard,1,171.63,Shipped,8/29/2025,
+20451,1000126,Webcam 1080p,1,90.81,Processing,8/31/2025,
+20452,1000062,Ergonomic Chair,1,127.43,Delivered,8/11/2025,8/16/2025
+20453,1000197,Wireless Headphones,1,106.02,Shipped,8/24/2025,
+20454,1000159,Wireless Headphones,3,87.29,Processing,8/30/2025,
+20455,1000090,Portable Charger,2,39.25,Delivered,8/5/2025,8/8/2025
+20456,1000055,Bluetooth Speaker,1,97.43,Shipped,8/29/2025,
+20457,1000256,Noise-Cancelling Headphones,2,157.84,Delivered,8/3/2025,8/9/2025
+20458,1000045,Portable Charger,1,37.3,Delivered,8/17/2025,8/20/2025
+20459,1000204,Noise-Cancelling Headphones,1,206.76,Delivered,8/2/2025,8/5/2025
+20460,1000237,Laptop Sleeve,1,47.78,Processing,8/30/2025,
+20461,1000187,USB-C Cable,1,18.55,Processing,9/1/2025,
+20462,1000236,Portable Charger,6,79.99,Shipped,8/28/2025,
+20463,1000321,Fitness Tracker,2,93.61,Processing,8/30/2025,
+20464,1000311,Portable Charger,2,62.75,Processing,9/1/2025,
+20465,1000020,Router AX,1,82.39,Processing,9/1/2025,
+20466,1000155,Laptop Sleeve,1,28.32,Processing,8/31/2025,
+20467,1000159,Wireless Mouse,1,39.52,Processing,8/31/2025,
+20468,1000254,Ergonomic Chair,1,176.4,Shipped,8/23/2025,
+20469,1000294,USB-C Cable,1,19.09,Processing,8/31/2025,
+20470,1000335,Noise-Cancelling Headphones,1,370.31,Delivered,7/13/2025,7/19/2025
+20471,1000299,Router AX,1,189.19,On Hold,8/29/2025,
+20472,1000348,Fitness Tracker,2,74.82,Shipped,8/27/2025,
+20473,1000176,Bluetooth Speaker,2,80.06,Delivered,7/27/2025,7/31/2025
+20474,1000315,Portable Charger,2,36.86,Processing,9/1/2025,
+20475,1000217,Mechanical Keyboard,1,236.73,Delivered,8/5/2025,8/8/2025
+20476,1000321,Mechanical Keyboard,1,156.64,Delivered,7/5/2025,7/11/2025
+20477,1000105,External SSD 1TB,1,157.5,Delivered,8/11/2025,8/14/2025
+20478,1000065,4K Monitor,1,504.76,Processing,8/30/2025,
+20479,1000286,Smartwatch,1,134.9,Processing,9/1/2025,
+20480,1000326,Portable Charger,4,52.63,Processing,9/1/2025,
+20481,1000030,Wireless Mouse,3,29.81,Shipped,8/29/2025,
+20482,1000103,Noise-Cancelling Headphones,1,141.15,Delivered,8/4/2025,8/7/2025
+20483,1000249,4K Monitor,1,295.14,Processing,8/30/2025,
+20484,1000263,Mechanical Keyboard,4,85.28,Delivered,7/14/2025,7/20/2025
+20485,1000153,Laptop Sleeve,1,45.95,Processing,8/31/2025,
+20486,1000288,Portable Charger,1,40.0,Delivered,8/12/2025,8/17/2025
+20487,1000280,External SSD 1TB,1,168.86,Processing,9/1/2025,
+20488,1000341,Laptop Sleeve,1,35.94,Shipped,8/26/2025,
+20489,1000207,Gaming Keyboard,1,67.16,Shipped,8/29/2025,
+20490,1000184,4K Monitor,2,282.56,Processing,8/31/2025,
+20491,1000143,Noise-Cancelling Headphones,1,159.12,Delivered,8/15/2025,8/20/2025
+20492,1000229,Fitness Tracker,2,90.96,Shipped,8/28/2025,
+20493,1000291,USB-C Cable,1,10.04,Shipped,8/22/2025,
+20494,1000023,Wireless Headphones,1,92.79,On Hold,8/29/2025,
+20495,1000248,Bluetooth Speaker,6,119.66,Shipped,8/22/2025,
+20496,1000288,Smartwatch,1,121.75,Shipped,8/24/2025,
+20497,1000222,4K Monitor,1,275.91,Shipped,8/28/2025,
+20498,1000004,USB-C Cable,1,18.86,Delivered,8/17/2025,8/23/2025
+20499,1000321,Router AX,1,237.04,Delivered,8/2/2025,8/8/2025
+20500,1000128,Portable Charger,4,24.68,Delivered,7/21/2025,7/25/2025
+20501,1000012,Webcam 1080p,1,113.95,Shipped,8/24/2025,
+20502,1000095,Ergonomic Chair,1,353.71,Cancelled,8/23/2025,
+20503,1000086,Fitness Tracker,3,171.99,Delivered,7/31/2025,8/3/2025
+20504,1000315,Wireless Earbuds,1,81.72,Delivered,7/6/2025,7/11/2025
+20505,1000182,Wireless Earbuds,3,65.31,Processing,9/1/2025,
+20506,1000189,Smartwatch,1,147.87,Processing,8/30/2025,
+20507,1000290,Webcam 1080p,1,120.51,Cancelled,8/16/2025,
+20508,1000253,External SSD 1TB,1,134.93,Processing,8/31/2025,
+20509,1000153,Router AX,1,166.21,Processing,8/31/2025,
+20510,1000116,Wireless Mouse,1,19.49,Delivered,7/3/2025,7/8/2025
+20511,1000205,Bluetooth Speaker,1,147.47,Delivered,8/6/2025,8/10/2025
+20512,1000245,Gaming Keyboard,1,82.73,Shipped,8/28/2025,
+20513,1000016,Router AX,4,221.06,Delivered,7/17/2025,7/22/2025
+20514,1000217,Laptop Sleeve,3,24.9,Delivered,7/25/2025,7/30/2025
+20515,1000263,External SSD 1TB,1,185.77,Processing,8/31/2025,
+20516,1000004,Wireless Mouse,4,55.48,Processing,9/1/2025,
+20517,1000151,Wireless Headphones,3,91.01,Shipped,8/27/2025,
+20518,1000178,Power Strip,1,12.29,Processing,8/31/2025,
+20519,1000165,Ergonomic Chair,1,238.13,On Hold,8/29/2025,
+20520,1000320,Laptop Sleeve,1,49.09,On Hold,8/28/2025,
+20521,1000317,Bluetooth Speaker,1,127.33,Processing,8/31/2025,
+20522,1000346,Wireless Earbuds,1,107.0,Shipped,8/23/2025,
+20523,1000292,External SSD 1TB,5,193.86,Shipped,8/25/2025,
+20524,1000331,Laptop Sleeve,5,25.47,Shipped,8/22/2025,
+20525,1000324,Wireless Headphones,1,119.36,Processing,8/31/2025,
+20526,1000229,Bluetooth Speaker,1,47.62,Shipped,8/25/2025,
+20527,1000284,Power Strip,1,28.74,Shipped,8/23/2025,
+20528,1000123,Power Strip,3,17.7,Shipped,8/22/2025,
+20529,1000116,Wireless Mouse,1,58.51,Processing,8/31/2025,
+20530,1000057,Portable Charger,1,71.72,Shipped,8/26/2025,
+20531,1000048,Gaming Keyboard,1,129.61,Shipped,8/27/2025,
+20532,1000250,Portable Charger,1,53.23,Processing,9/1/2025,
+20533,1000293,Fitness Tracker,1,165.62,Cancelled,8/25/2025,
+20534,1000290,Bluetooth Speaker,1,132.17,Delivered,8/14/2025,8/20/2025
+20535,1000225,Laptop Sleeve,1,45.21,Shipped,8/24/2025,
+20536,1000058,Ergonomic Chair,1,130.62,Delivered,7/27/2025,7/31/2025
+20537,1000200,Desk Lamp,2,16.84,On Hold,8/27/2025,
+20538,1000288,4K Monitor,1,509.98,Processing,8/31/2025,
+20539,1000316,Smartphone Case,3,18.08,Processing,8/30/2025,
+20540,1000021,Wireless Headphones,2,109.13,On Hold,8/30/2025,
+20541,1000235,Noise-Cancelling Headphones,1,136.15,Processing,8/31/2025,
+20542,1000044,Router AX,3,247.71,Processing,9/1/2025,
+20543,1000058,USB-C Cable,1,8.34,Delivered,8/4/2025,8/9/2025
+20544,1000174,Wireless Headphones,1,117.78,Processing,9/1/2025,
+20545,1000190,Ergonomic Chair,3,321.16,Cancelled,8/13/2025,
+20546,1000250,Smartphone Case,3,26.32,Shipped,8/24/2025,
+20547,1000182,Desk Lamp,1,23.08,Delivered,7/31/2025,8/6/2025
+20548,1000017,Portable Charger,2,35.27,Processing,9/1/2025,
+20549,1000228,Wireless Headphones,1,118.66,Shipped,8/29/2025,
+20550,1000058,Wireless Headphones,1,94.15,Processing,9/1/2025,
+20551,1000132,Wireless Mouse,1,20.05,Cancelled,8/13/2025,
+20552,1000342,Webcam 1080p,1,113.61,Shipped,8/23/2025,
+20553,1000128,Desk Lamp,1,49.88,Delivered,8/2/2025,8/8/2025
+20554,1000137,Mechanical Keyboard,3,62.61,Shipped,8/29/2025,
+20555,1000077,4K Monitor,1,400.7,Delivered,8/8/2025,8/12/2025
+20556,1000018,Bluetooth Speaker,1,51.86,Delivered,7/3/2025,7/9/2025
+20557,1000347,Router AX,1,128.5,Shipped,8/24/2025,
+20558,1000081,Mechanical Keyboard,1,134.74,Delivered,7/6/2025,7/11/2025
+20559,1000312,Ergonomic Chair,1,122.76,Shipped,8/23/2025,
+20560,1000110,Noise-Cancelling Headphones,1,368.19,Shipped,8/28/2025,
+20561,1000022,Gaming Keyboard,1,75.45,Shipped,8/29/2025,
+20562,1000239,Wireless Earbuds,1,103.46,Shipped,8/22/2025,
+20563,1000181,Wireless Earbuds,1,40.65,Shipped,8/22/2025,
+20564,1000170,Portable Charger,1,21.22,Shipped,8/29/2025,
+20565,1000311,Smartphone Case,1,22.61,Delivered,8/18/2025,8/23/2025
+20566,1000073,Smartwatch,1,176.88,Processing,9/1/2025,
+20567,1000134,USB-C Cable,1,13.96,Shipped,8/23/2025,
+20568,1000071,Smartphone Case,1,28.29,Cancelled,8/7/2025,
+20569,1000048,Gaming Keyboard,1,166.13,Delivered,7/13/2025,7/16/2025
+20570,1000324,Fitness Tracker,1,117.17,Shipped,8/25/2025,
+20571,1000121,Laptop Sleeve,1,38.84,Shipped,8/24/2025,
+20572,1000174,USB-C Cable,2,13.11,Delivered,7/19/2025,7/25/2025
+20573,1000179,Desk Lamp,1,38.62,Shipped,8/28/2025,
+20574,1000172,Wireless Earbuds,4,137.19,Delivered,7/20/2025,7/24/2025
+20575,1000257,USB-C Cable,1,18.51,Delivered,7/24/2025,7/28/2025
+20576,1000178,Laptop Sleeve,1,19.74,Processing,8/31/2025,
+20577,1000343,Mechanical Keyboard,2,136.94,Shipped,8/26/2025,
+20578,1000154,Wireless Mouse,2,40.57,Processing,8/31/2025,
+20579,1000157,Smartwatch,3,245.32,Shipped,8/29/2025,
+20580,1000174,Bluetooth Speaker,1,140.54,Shipped,8/25/2025,
+20581,1000040,Power Strip,2,11.92,Shipped,8/24/2025,
+20582,1000239,USB-C Cable,3,19.58,Delivered,8/3/2025,8/9/2025
+20583,1000034,4K Monitor,1,327.69,Processing,9/1/2025,
+20584,1000131,Desk Lamp,1,10.91,Processing,8/30/2025,
+20585,1000137,Portable Charger,1,62.25,Processing,8/30/2025,
+20586,1000204,Mechanical Keyboard,1,98.06,Delivered,7/19/2025,7/24/2025
+20587,1000256,Fitness Tracker,3,95.56,Delivered,8/19/2025,8/23/2025
+20588,1000066,Router AX,2,59.71,Processing,8/30/2025,
+20589,1000294,Wireless Earbuds,3,119.08,Processing,9/1/2025,
+20590,1000138,Desk Lamp,1,35.69,Processing,8/31/2025,
+20591,1000165,Wireless Headphones,1,74.85,Shipped,8/29/2025,
+20592,1000013,4K Monitor,1,362.12,Delivered,8/14/2025,8/19/2025
+20593,1000172,Wireless Mouse,1,15.69,Shipped,8/26/2025,
+20594,1000023,Bluetooth Speaker,2,105.15,Shipped,8/24/2025,
+20595,1000253,Router AX,4,129.9,Cancelled,8/29/2025,
+20596,1000006,Wireless Headphones,1,124.76,Shipped,8/23/2025,
+20597,1000160,Smartphone Case,1,18.29,Delivered,7/17/2025,7/20/2025
+20598,1000168,Wireless Mouse,1,17.38,Processing,8/30/2025,
+20599,1000073,Ergonomic Chair,1,330.15,Processing,8/30/2025,
+20600,1000185,External SSD 1TB,2,114.72,Delivered,8/9/2025,8/13/2025
+20601,1000284,Laptop Sleeve,1,38.0,Delivered,8/17/2025,8/21/2025
+20602,1000169,Portable Charger,1,64.45,Shipped,8/23/2025,
+20603,1000244,Smartphone Case,1,25.51,Shipped,8/28/2025,
+20604,1000281,Mechanical Keyboard,2,166.26,Shipped,8/26/2025,
+20605,1000271,Smartwatch,1,126.36,Processing,9/1/2025,
+20606,1000243,Fitness Tracker,1,155.19,Delivered,7/28/2025,8/2/2025
+20607,1000185,Laptop Sleeve,1,49.62,Processing,9/1/2025,
+20608,1000046,Wireless Headphones,1,103.71,Processing,8/30/2025,
+20609,1000278,Ergonomic Chair,1,161.47,Delivered,8/16/2025,8/22/2025
+20610,1000132,Router AX,2,123.11,Processing,9/1/2025,
+20611,1000090,Wireless Mouse,1,37.83,Shipped,8/29/2025,
+20612,1000124,Mechanical Keyboard,1,246.63,Shipped,8/28/2025,
+20613,1000325,USB-C Cable,1,18.6,Shipped,8/24/2025,
+20614,1000108,Wireless Earbuds,2,126.87,Processing,8/30/2025,
+20615,1000337,Wireless Headphones,3,64.57,Delivered,8/12/2025,8/15/2025
+20616,1000205,USB-C Cable,1,6.83,Shipped,8/25/2025,
+20617,1000209,Webcam 1080p,2,124.49,Delivered,8/11/2025,8/17/2025
+20618,1000114,Wireless Headphones,1,77.63,Shipped,8/29/2025,
+20619,1000222,Portable Charger,1,33.87,Processing,8/31/2025,
+20620,1000217,Smartwatch,1,159.68,On Hold,8/28/2025,
+20621,1000110,Power Strip,4,25.39,Shipped,8/24/2025,
+20622,1000136,Laptop Sleeve,1,43.79,Shipped,8/26/2025,
+20623,1000169,Wireless Headphones,1,93.98,Delivered,7/21/2025,7/26/2025
+20624,1000082,Wireless Earbuds,1,115.1,Shipped,8/23/2025,
+20625,1000231,Gaming Keyboard,1,136.87,Delivered,8/5/2025,8/10/2025
+20626,1000107,USB-C Cable,2,6.64,Delivered,8/10/2025,8/13/2025
+20627,1000224,Wireless Mouse,1,33.43,Processing,8/31/2025,
+20628,1000152,Wireless Headphones,1,116.34,Processing,9/1/2025,
+20629,1000004,Laptop Sleeve,1,46.9,Processing,8/31/2025,
+20630,1000180,Fitness Tracker,1,167.66,Shipped,8/22/2025,
+20631,1000203,Bluetooth Speaker,1,79.69,Delivered,7/19/2025,7/24/2025
+20632,1000340,Webcam 1080p,2,118.19,On Hold,8/28/2025,
+20633,1000016,Power Strip,2,13.15,Delivered,8/13/2025,8/17/2025
+20634,1000007,Smartphone Case,3,12.69,Shipped,8/23/2025,
+20635,1000294,External SSD 1TB,1,160.79,Delivered,8/6/2025,8/11/2025
+20636,1000024,Wireless Earbuds,1,47.09,Processing,9/1/2025,
+20637,1000249,Laptop Sleeve,1,33.38,Processing,9/1/2025,
+20638,1000114,Desk Lamp,1,15.91,Delivered,7/26/2025,7/29/2025
+20639,1000256,Fitness Tracker,1,138.88,Delivered,7/28/2025,8/3/2025
+20640,1000039,USB-C Cable,2,19.58,Delivered,7/21/2025,7/24/2025
+20641,1000114,Bluetooth Speaker,1,62.75,Processing,8/30/2025,
+20642,1000135,Smartwatch,1,113.77,Processing,8/31/2025,
+20643,1000260,Smartphone Case,4,18.15,Shipped,8/23/2025,
+20644,1000185,Smartwatch,2,102.11,Delivered,7/12/2025,7/18/2025
+20645,1000334,Mechanical Keyboard,1,163.34,Shipped,8/22/2025,
+20646,1000210,Smartwatch,1,179.85,Shipped,8/23/2025,
+20647,1000214,Webcam 1080p,2,127.28,Shipped,8/27/2025,
+20648,1000197,External SSD 1TB,1,174.48,Delivered,7/29/2025,8/1/2025
+20649,1000325,Wireless Headphones,1,76.73,Shipped,8/22/2025,

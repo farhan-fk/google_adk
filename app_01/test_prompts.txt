@@ -1,0 +1,269 @@
+===============================================================================
+TEST PROMPTS FOR LNW PROMPTING TECHNIQUES LESSON
+===============================================================================
+Company: https://www.lnw.com/
+Instructions: Copy and paste these prompts into your browser to test each agent
+Uncomment the corresponding root_agent in agent.py before testing
+
+
+===============================================================================
+TECHNIQUE 1: ROLE-BASED PROMPTING
+===============================================================================
+Agent: role_based_agent (Senior Software Architect)
+
+Test Prompt 1:
+"We need to build a new e-commerce platform that can handle 10,000 concurrent users. What architecture would you recommend?"
+
+Test Prompt 2:
+"Our monolithic application is becoming hard to maintain. Should we migrate to microservices? What are the trade-offs?"
+
+Test Prompt 3:
+"How should we design a real-time notification system for our mobile app with millions of users?"
+
+Expected Output: Architectural recommendations with scalability considerations
+
+
+===============================================================================
+TECHNIQUE 2: CHAIN-OF-THOUGHT PROMPTING
+===============================================================================
+Agent: chain_of_thought_agent (Problem-Solving AI)
+
+Test Prompt 1:
+"A customer reports that their payment was deducted twice but they only received one confirmation email. How should we investigate this issue?"
+
+Test Prompt 2:
+"We have 5 developers and a 3-month deadline to build a CRM system. Is this realistic and how should we approach it?"
+
+Test Prompt 3:
+"Our website loads in 8 seconds on mobile. How do I identify and fix the bottlenecks?"
+
+Expected Output: Step-by-step analysis with reasoning process shown
+
+
+===============================================================================
+TECHNIQUE 3: FEW-SHOT PROMPTING
+===============================================================================
+Agent: few_shot_agent (Customer Feedback Analyzer)
+
+Test Prompt 1:
+"The search feature returns irrelevant results most of the time"
+
+Test Prompt 2:
+"Amazing update! The new dashboard is so much cleaner and easier to navigate"
+
+Test Prompt 3:
+"I can't figure out how to export my data. There's no clear button or instructions"
+
+Test Prompt 4:
+"App keeps logging me out every 5 minutes, very frustrating"
+
+Expected Output: Categorized feedback with sentiment, priority, and action items
+
+
+===============================================================================
+TECHNIQUE 4: CONSTRAINT-BASED PROMPTING
+===============================================================================
+Agent: constraint_based_agent (Technical Documentation Writer)
+
+Test Prompt 1:
+"Explain what RESTful APIs are and how to use them"
+
+Test Prompt 2:
+"How do I implement user authentication in a web application?"
+
+Test Prompt 3:
+"What is the difference between SQL and NoSQL databases?"
+
+Expected Output: Concise explanations under 200 words with bullet points and key takeaways
+
+
+===============================================================================
+TECHNIQUE 5: PERSONA + TASK PROMPTING
+===============================================================================
+Agent: persona_task_agent (Data Privacy Compliance Officer)
+
+Test Prompt 1:
+"We want to store user browsing history to improve recommendations. Is this okay?"
+
+Test Prompt 2:
+"Our marketing team wants to share customer email addresses with a third-party analytics service. What should we consider?"
+
+Test Prompt 3:
+"A user requested deletion of their account. What data do we need to remove and what can we keep?"
+
+Expected Output: Compliance assessment with regulatory references and recommendations
+
+
+===============================================================================
+TECHNIQUE 6: CONTEXTUAL PROMPTING
+===============================================================================
+Agent: contextual_agent (LNW AI Assistant)
+
+Test Prompt 1:
+"What solutions does LNW offer for healthcare providers looking to modernize their IT infrastructure?"
+
+Test Prompt 2:
+"I'm a retail company interested in AI integration. How can LNW help?"
+
+Test Prompt 3:
+"What makes LNW different from other technology solution providers?"
+
+Test Prompt 4:
+"What are the latest trends in cloud security that LNW clients should know about?"
+
+Expected Output: Responses aligned with LNW brand values and industry knowledge
+
+
+===============================================================================
+TECHNIQUE 7: NEGATIVE PROMPTING
+===============================================================================
+Agent: negative_prompting_agent (Professional Email Writer)
+
+Test Prompt 1:
+"Write an email declining a meeting request because I'm too busy"
+
+Test Prompt 2:
+"Write an email to a client explaining that their project will be delayed by 2 weeks"
+
+Test Prompt 3:
+"Write a follow-up email to someone who hasn't responded to my proposal in 10 days"
+
+Expected Output: Professional emails without casual language, emojis, or over-promising
+
+
+===============================================================================
+TECHNIQUE 8: STRUCTURED OUTPUT PROMPTING
+===============================================================================
+Agent: structured_output_agent (Meeting Notes AI)
+
+Test Prompt 1:
+"We had a product planning meeting today with Sarah, John, and Mike. We discussed the new mobile app features. Sarah will design the UI by next Friday. John is handling backend API development due March 15th. We decided to use React Native instead of Flutter. Mike will research push notification services and report back on Monday. We'll have another meeting next Tuesday to review progress."
+
+Test Prompt 2:
+"Team standup on January 15th with the dev team - Alex, Maria, and Tom. Discussed sprint progress. Maria completed the login feature. Alex is stuck on database migration, needs help from Tom. Tom will pair program with Alex tomorrow. We decided to push the release date by 3 days due to testing issues. Next standup is tomorrow at 10 AM."
+
+Expected Output: Structured meeting summaries with consistent formatting
+
+
+===============================================================================
+TECHNIQUE 9: ITERATIVE REFINEMENT PROMPTING
+===============================================================================
+Agent: iterative_refinement_agent (Content Quality Assurance AI)
+
+Test Prompt 1:
+"Explain cloud computing to a non-technical audience"
+
+Test Prompt 2:
+"What are the benefits of agile methodology?"
+
+Test Prompt 3:
+"How does encryption work?"
+
+Expected Output: Initial response, self-review, and refined version
+
+
+===============================================================================
+TECHNIQUE 10: MULTI-PERSPECTIVE PROMPTING
+===============================================================================
+Agent: multi_perspective_agent (Strategic Business Analyst)
+
+Test Prompt 1:
+"Should we build our own CRM system or buy an existing solution like Salesforce?"
+
+Test Prompt 2:
+"We're considering migrating all our infrastructure to the cloud. Is this a good idea?"
+
+Test Prompt 3:
+"Should we invest in developing a mobile app or focus on improving our website first?"
+
+Expected Output: Analysis from financial, technical, user, and risk perspectives
+
+
+===============================================================================
+ADVANCED TEST SCENARIOS
+===============================================================================
+
+MIXED SCENARIO 1: (Try with different agents)
+"Our e-commerce site had 50% cart abandonment rate last month. What should we do?"
+
+MIXED SCENARIO 2: (Try with different agents)
+"We received a data breach report affecting 500 user accounts. What are the next steps?"
+
+MIXED SCENARIO 3: (Try with different agents)
+"Customer satisfaction scores dropped from 4.5 to 3.2 stars after our latest update."
+
+MIXED SCENARIO 4: (Try with different agents)
+"We have $100K budget to improve our platform. Where should we invest it?"
+
+
+===============================================================================
+BEST PRACTICES WHEN TESTING
+===============================================================================
+
+1. COMPARE OUTPUTS:
+   - Test the same prompt with different techniques
+   - Notice how the agent's response changes based on the instruction prompt
+
+2. EVALUATE QUALITY:
+   - Does the response match the expected format?
+   - Is the tone appropriate for the persona?
+   - Does it follow the constraints specified?
+
+3. ITERATE:
+   - If responses aren't good enough, refine the instruction prompt
+   - Add more examples (for few-shot)
+   - Add more constraints
+   - Be more specific about the role
+
+4. MIX TECHNIQUES:
+   - Combine role-based + constraints
+   - Use few-shot + structured output
+   - Apply chain-of-thought + multi-perspective
+
+5. DOCUMENT WHAT WORKS:
+   - Keep track of which techniques work best for your use cases
+   - Note any modifications you made to improve results
+
+
+===============================================================================
+EXPECTED BEHAVIORS BY TECHNIQUE
+===============================================================================
+
+TECHNIQUE 1 (Role-Based): Should sound like an expert in that field
+TECHNIQUE 2 (Chain-of-Thought): Should show reasoning steps clearly
+TECHNIQUE 3 (Few-Shot): Should match the example format exactly
+TECHNIQUE 4 (Constraint-Based): Should respect all constraints (length, format, etc.)
+TECHNIQUE 5 (Persona+Task): Should follow specific workflow and approach
+TECHNIQUE 6 (Contextual): Should reference LNW context and values
+TECHNIQUE 7 (Negative): Should avoid all the "DO NOT" items
+TECHNIQUE 8 (Structured): Should use exact format/template provided
+TECHNIQUE 9 (Iterative): Should show initial response + refinement
+TECHNIQUE 10 (Multi-Perspective): Should analyze from all 4 perspectives
+
+
+===============================================================================
+TROUBLESHOOTING
+===============================================================================
+
+Problem: Agent not following instructions
+Solution: Make instructions more explicit, use imperative language
+
+Problem: Inconsistent output format
+Solution: Use structured output prompting with examples
+
+Problem: Tone is off
+Solution: Strengthen role/persona definition, add negative prompting
+
+Problem: Too verbose or too brief
+Solution: Add length constraints explicitly
+
+Problem: Missing important context
+Solution: Add more contextual information to the instruction
+
+
+===============================================================================
+END OF TEST PROMPTS
+===============================================================================
+
+Happy Testing!
+For questions or support, contact LNW training team.
